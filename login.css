@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #dff3ff, #8bc8f0);
+    padding: 20px;
+}
+
+/* LOGIN FORM */
+form {
+    width: 430px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 80, 150, 0.18);
+    animation: fadeIn 0.8s ease;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* TITLE */
+h2 {
+    font-size: 32px;
+    color: #0878c9;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* DESCRIPTION */
+span {
+    color: #777;
+    font-size: 14px;
+}
+
+span a {
+    color: #0878c9;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+span a:hover {
+    color: #004d80;
+    text-decoration: underline;
+}
+
+/* TABLE ROW */
+td {
+    padding: 12px 5px;
+    color: #333;
+}
+
+td b {
+    font-size: 14px;
+    color: #444;
+}
+
+/* INPUT */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    height: 48px;
+    padding: 12px 15px;
+    border: 1px solid #dce5ec;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: #f8fbfd;
+    transition: 0.3s;
+}
+
+/* INPUT FOCUS */
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #0878c9;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(8, 120, 201, 0.1);
+}
+
+/* PLACEHOLDER */
+input::placeholder {
+    color: #aaa;
+}
+
+/* LOGIN BUTTON */
+input[type="submit"] {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #0878c9, #00a6d6);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #005a9e, #0085b8);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(8, 120, 201, 0.25);
+}
+
+/* BUTTON CLICK */
+input[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+    form {
+        width: 100%;
+        padding: 25px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    td {
+        padding: 9px 3px;
+    }
+}
